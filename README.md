@@ -1,6 +1,14 @@
 # Vidyora
 Read less. Understand more. A local-first document intelligence prototype by Aayushi Singh.
 
+
+![Release](https://img.shields.io/github/v/release/Aayushisingh001/Vidyora)
+![Tests](https://github.com/Aayushisingh001/Vidyora/actions/workflows/tests.yml/badge.svg)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E)
+![Privacy](https://img.shields.io/badge/Privacy-Local%20First-00897B)
+[![Live App](https://img.shields.io/badge/Live-Launch%20Vidyora-2563EB)](https://aayushisingh001.github.io/Vidyora/)
+
+
 ## Run / deploy
 Upload the extracted contents to a GitHub repository (include hidden .github directory). Settings → Pages → Deploy from a branch → main → /(root) → Save. Open the published URL. For local development run `python -m http.server 8000` and visit localhost:8000. No npm install required. Run `node --test engine.test.mjs` with Node 22.
 
